@@ -3,10 +3,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
 import { GUI } from 'https://cdn.skypack.dev/lil-gui@0.16.1';
-
 const containerEl = document.querySelector('.container');
 const canvasEl = document.querySelector('#canvas');
-
 let renderer, scene, mainCamera, mainOrbit, lightHolder;
 let importedScene, instancedMesh, voxelGeometry, voxelMaterial;
 let dummy,
